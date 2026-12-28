@@ -206,7 +206,7 @@ CrossPoint.registerPlugin(async (container, api) => {
       }
       const serializer=new XMLSerializer();
       state.zip.file(state.opfPath,serializer.serializeToString(state.opf));
-      const blob=await state.zip.generateAsync({type:"blob",compression:"DEFLATE",compressionOptions:{level:6}});
+      const blob=await state.zip.generateAsync({type:"blob"});
       const fileName=state.selected.split("/").pop();
       const parent=state.selected.slice(0,state.selected.lastIndexOf("/"))||"/";
       const data=new FormData(); data.append("file",blob,fileName);

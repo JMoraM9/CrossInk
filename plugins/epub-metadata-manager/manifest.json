@@ -1,0 +1,12 @@
+{
+  "name": "epub-metadata-manager",
+  "title": "EPUB Metadata & Cover Manager",
+  "description": "Edit EPUB metadata and replace book covers from the CrossInk web portal.",
+  "author": "JMoraM9",
+  "version": "1.0.0",
+  "mount": "files",
+  "files": [
+    "manifest.json",
+    "plugin.js"
+  ]
+}
